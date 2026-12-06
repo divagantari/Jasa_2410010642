@@ -2,7 +2,7 @@
 
 Aplikasi desktop berbasis Java Swing dengan database MySQL/MariaDB untuk mengelola usaha jasa pencucian mobil dan motor. Dibuat dengan NetBeans sebagai tugas praktikum Pemrograman Berorientasi Objek.
 
-- **Nama:** Diva Gantari
+- **Nama:** Marchella Diva Gantari
 - **NIM:** 2410010642
 
 ## Fitur
